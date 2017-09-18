@@ -13,7 +13,7 @@
 | `s`   | dyad    | Get the string named <right hand arg> in the JSON object <left hand arg>                                                                                            | getstr. |
 | `c`   | monad   | Encode the URL                                                                                                                                                      | enc.    |
 | `i`   | control | If <left hand arg> is `true` or `1`, run <right hand arg>. If there is an `e` in <right hand arg>, and the previous test failed, run everything after that instead. | if.     |
-| `"`   | special | Take everything until the next `"` and use that as a string.
+| `"`   | special | Take everything until the next `"` and use that as a string. | str. |
 
 Compression only works within strings (double quotes).
 
