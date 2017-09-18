@@ -8,7 +8,7 @@
 | `=`   | dyad    | Check for equality                                                                                                                                                  | eq.     |
 | `@`   | dyad    | Get the <right hand arg> element of the <left hand arg> array                                                                                                       | nth.    |
 | `r`   | dyad    | Get the array named <right hand arg> in the <left hand arg> JSON object                                                                                             | arr.    |
-| `f`   | monad   | Get the contents of the URL                                                                                                                                         | get.    |
+| `f`   | monad   | Get the contents of the URL                                                                                                                                         | fetch.    |
 | `>`   | monad   | Append the tail of the string to itself                                                                                                                             | ext.    |
 | `s`   | dyad    | Get the string named <right hand arg> in the JSON object <left hand arg>                                                                                            | getstr. |
 | `c`   | monad   | Encode the URL                                                                                                                                                      | enc.    |
