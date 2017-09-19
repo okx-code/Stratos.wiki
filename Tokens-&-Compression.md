@@ -22,7 +22,7 @@ In strings, a `%` is replaced by a line of input.
 | Short form | Long form               |
 |------------|-------------------------|
 | `⁰`        | `count`                 |
-| `¹`        | `api.stackexchange.com` |
+| `¹`        | `api.stackexchange.com/` |
 | `²`        | `?site=codegolf`        |
 | `³`        | `display`               |
 | `⁴`        | `name`                  |
